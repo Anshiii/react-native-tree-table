@@ -1,3 +1,5 @@
+
+
 # react-native-tree-table
 
 在 FlatList 基础上封装的表格组件，支持树形数据的渲染。
@@ -104,7 +106,7 @@ const columns2 = [
   }
 ];
 
-<Table dataSource={data} columns={columns} />
+<Table dataSource={data2} columns={columns2} />
 ```
 
 ![表格截图.gif](https://upload-images.jianshu.io/upload_images/3748553-4c23efdfd039efd2.gif?imageMogr2/auto-orient/strip)
